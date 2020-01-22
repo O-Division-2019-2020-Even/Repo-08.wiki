@@ -1,6 +1,6 @@
 * Need statement :Lizards, snakes, spiders which live in arid sandy areas protect themselves from predators by digging themselves in sand. A insects and reptile museum wishes to mimic this action through a robot.
 * Designers : Pratheek P,Shivanand,Ranjitha,Bhavana
-* Client : Jyothi mam
+
 * Users : Children visiting the museum
 
 |QUESTIONS|ANSWER|OBJECTIVE|CONSTRAINT|FUNCTION|
@@ -19,7 +19,7 @@
 ## 1.1Identify user objectives:
 |SL.No|Objectives|Requirements|
 |-----|----------|------------|
-|1|Which type of land sweeper you need?|Lizard|
+|1|Which type of land dweller you need?|A Lizard|
 |2|Where will the robot be used?|In science labs and museum|
 |3|Should the robot be maintenance free?|Yes|
 |4|Should the robot be able to withstand shocks and water?|Yes|
