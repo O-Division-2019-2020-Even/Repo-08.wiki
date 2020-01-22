@@ -4,6 +4,7 @@ Lizards, snakes, spiders which live in arid sandy areas protect themselves from 
 * Designers : Pratheek P,Shivanand,Ranjita D G,Bhavana
 
 * Users : Children visiting the museum.
+To get the clarification regarding what our client actually wants from our LAND DWELLING MACHINE, herewe have translated the client's need into the form that we require.
 
 |QUESTIONS|ANSWER|OBJECTIVE|CONSTRAINT|FUNCTION|
 |---------|------|---------|----------|--------|
