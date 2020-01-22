@@ -20,7 +20,7 @@ Lizards, snakes, spiders which live in arid sandy areas protect themselves from 
 |11.What type of materials should be used?|The materials should be lightweight and not have any sharp edges||✓||
 
 
-## 1.2 Basic survey and requirements:
+## 1.1 Basic survey and requirements:
 |SL.No|Observations|Requirements|
 |-----|------------|------------|
 |1|Weight of the machine|Less than 2kg|
@@ -29,7 +29,7 @@ Lizards, snakes, spiders which live in arid sandy areas protect themselves from 
 |4|Operation|The robot should dig the ground and cover itself with sand|
 
 
-## 1.3 Identify client's objectives:
+## 1.2 Identify client's objectives:
 |SL.No|Objectives|Requirements|
 |-----|----------|------------|
 |1|Which type of land dweller you need?|A lizard|
@@ -37,7 +37,7 @@ Lizards, snakes, spiders which live in arid sandy areas protect themselves from 
 |3|Should the robot be maintenance free?|Yes|
 |4|Should the robot be able to withstand shocks and water?|Yes|
 
-## 1.4 Constraints
+## 1.3 Constraints
 |SL.No|Constraints|
 |-----|-----------|
 |1.|Dimensions-30cm|
@@ -49,3 +49,16 @@ Lizards, snakes, spiders which live in arid sandy areas protect themselves from 
 |7.|The machine should contain high quality battery source.|
 |8.|The machine has to be preferable in sand.|
 |9.|The machine should have better clearance so as to reduce friction.|
+## Problem defination version 1.3
+"Design an automatic land dweller machine which is affordable. The device must be portable that allows one to carry it anywhere with less efforts. The land dwelling machine so designed should be good in its appearance and marked to be attractive. The machine should weigh less than 5kg and it is to be small in size.The machine must be 30cm in length. It should be affordable which implies its cost to be limited and not greater than Rs.4000/-.
+
+
+## 1.4 Functions
+|SL.No|Functions|
+|-----|---------|
+|1.|The machine should be provide with a 'start' and 'stop' button.|
+|2.|The machine should be able to dig and cover itself.|
+|3.|The movements of machine must be co-ordinated and balanced.|
+|4.|The machine may have function of sensing the obstacles.|
+## Problem defination version 1.4
+"Design a land dwelling machine which can dig and cover itself in sand. The device must be portable that allows one to carry it anywhere with less efforts. The land dwelling machine so designed should be good in its appearance and marked to be attractive. The machine should weigh less than 5kg and it is to be small in size. It should be affordable which implies its cost to be limited and not greater than Rs.4000/-. The machine must have balanced and co-ordinated movements. The machine must contain 'START' and 'STOP' button. 
