@@ -45,3 +45,7 @@ Lizards, snakes, spiders which live in arid sandy areas protect themselves from 
 |3.|The machine should be shockproof and waterproof.|
 |4.|The machine should weigh less than 5kg.|
 |5.|The cost of the machine should be 3000-4000 rupees.|
+|6.|The machine should should complete its action of digging and covering within certain time.|
+|7.|The machine should contain high quality battery source.|
+|8.|The machine has to be preferable in sand.|
+|9.|The machine should have better clearance so as to reduce friction.|
