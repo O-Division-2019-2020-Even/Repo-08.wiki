@@ -3,7 +3,7 @@
 Lizards, snakes, spiders which live in arid sandy areas protect themselves from predators by digging themselves in sand. A insects and reptile museum wishes to mimic this action through a robot.
 * Designers : Pratheek P,Shivanand,Ranjita D G,Bhavana
 
-* Users : Children visiting the museum
+* Users : Children visiting the museum.
 
 |QUESTIONS|ANSWER|OBJECTIVE|CONSTRAINT|FUNCTION|
 |---------|------|---------|----------|--------|
@@ -20,7 +20,7 @@ Lizards, snakes, spiders which live in arid sandy areas protect themselves from 
 |11.What type of materials should be used?|The materials should be lightweight and not have any sharp edges||✓||
 
 
-## 1.1 Basic survey and requirements:
+## 1.2 Basic survey and requirements:
 |SL.No|Observations|Requirements|
 |-----|------------|------------|
 |1|Weight of the machine|Less than 2kg|
@@ -29,10 +29,19 @@ Lizards, snakes, spiders which live in arid sandy areas protect themselves from 
 |4|Operation|The robot should dig the ground and cover itself with sand|
 
 
-## 1.2 Identify client's objectives:
+## 1.3 Identify client's objectives:
 |SL.No|Objectives|Requirements|
 |-----|----------|------------|
-|1|Which type of land dweller you need?|A Lizard|
-|2|Where will the robot be used?|In science labs and museum|
+|1|Which type of land dweller you need?|A lizard|
+|2|Where will the robot be used?|In Science labs and Museum|
 |3|Should the robot be maintenance free?|Yes|
 |4|Should the robot be able to withstand shocks and water?|Yes|
+
+## 1.4 Constraints
+|SL.No|Constraints|
+|-----|-----------|
+|1.|Dimensions-30cm|
+|2.|The machine should be completed within a timeframe of 2months.|
+|3.|The machine should be shockproof and waterproof.|
+|4.|The machine should weigh less than 5kg.|
+|5.|The cost of the machine should be 3000-4000 rupees.|
