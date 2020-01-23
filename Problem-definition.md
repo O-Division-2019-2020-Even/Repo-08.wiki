@@ -44,9 +44,9 @@ To get the clarification regarding what our client actually wants from our LAND 
 |1.|Dimensions-30cm|
 |2.|The machine should be completed within a timeframe of 2months.|
 |3.|The machine should be shockproof and waterproof.|
-|4.|The machine should weigh less than 5kg.|
+|4.|The machine should weigh less than 2kg.|
 |5.|The cost of the machine should be 3000-4000 rupees.|
-|6.|The machine should should complete its action of digging and covering within certain time.|
+|6.|The machine  should complete its action of digging and covering within certain time.|
 |7.|The machine should contain a battery source.|
 
 |8.|The machine should have better clearance so as to reduce friction.|
@@ -58,5 +58,6 @@ To get the clarification regarding what our client actually wants from our LAND 
 |2.|The machine should be able to dig and cover itself.|
 |3.|The movements of machine must be co-ordinated and balanced.|
 |4.|The machine may have function of sensing the obstacles.|
-## Problem defination version 1.3
-"Design an automatic land dweller machine which is affordable. The device must be portable that allows one to carry it anywhere with less efforts. The land dwelling machine so designed should be good in its appearance and marked to be attractive. The machine should weigh less than 5kg and it is to be small in size.The machine must be 30cm in length. It should be affordable which implies its cost to be limited and not greater than Rs.4000/-.
+## Problem definition version
+
+"Design an automatic land dweller machine which is affordable. The device must be portable that allows one to carry it anywhere with less efforts. The land dwelling machine so designed should be good in its appearance and  attractive. The machine should weigh less than 2kg and it is to be small in size.The machine must be 30cm in length. It should be affordable which implies its cost to be limited and not greater than Rs.4000/-.
