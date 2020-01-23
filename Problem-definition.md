@@ -1,7 +1,7 @@
 * Need statement :
 
 Lizards, snakes, spiders which live in arid sandy areas protect themselves from predators by digging themselves in sand. A insects and reptile museum wishes to mimic this action through a robot.
-* Designers : Pratheek P,Shivanand,Ranjita D G,Bhavana
+* Designers : Pratheek P,Sivanand,Ranjita D G,Bhavana
 
 * Users : Children visiting the museum.
 To get the clarification regarding what our client actually wants from our LAND DWELLING MACHINE, herewe have translated the client's need into the form that we require.
