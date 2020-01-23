@@ -47,12 +47,9 @@ To get the clarification regarding what our client actually wants from our LAND 
 |4.|The machine should weigh less than 5kg.|
 |5.|The cost of the machine should be 3000-4000 rupees.|
 |6.|The machine should should complete its action of digging and covering within certain time.|
-|7.|The machine should contain high quality battery source.|
-|8.|The machine has to be preferable in sand.|
-|9.|The machine should have better clearance so as to reduce friction.|
-## Problem defination version 1.3
-"Design an automatic land dweller machine which is affordable. The device must be portable that allows one to carry it anywhere with less efforts. The land dwelling machine so designed should be good in its appearance and marked to be attractive. The machine should weigh less than 5kg and it is to be small in size.The machine must be 30cm in length. It should be affordable which implies its cost to be limited and not greater than Rs.4000/-.
+|7.|The machine should contain a battery source.|
 
+|8.|The machine should have better clearance so as to reduce friction.|
 
 ## 1.4 Functions
 |SL.No|Functions|
@@ -61,5 +58,5 @@ To get the clarification regarding what our client actually wants from our LAND 
 |2.|The machine should be able to dig and cover itself.|
 |3.|The movements of machine must be co-ordinated and balanced.|
 |4.|The machine may have function of sensing the obstacles.|
-## Problem defination version 1.4
-"Design a land dwelling machine which can dig and cover itself in sand. The device must be portable that allows one to carry it anywhere with less efforts. The land dwelling machine so designed should be good in its appearance and marked to be attractive. The machine should weigh less than 5kg and it is to be small in size. It should be affordable which implies its cost to be limited and not greater than Rs.4000/-. The machine must have balanced and co-ordinated movements. The machine must contain 'START' and 'STOP' button. 
+## Problem defination version 1.3
+"Design an automatic land dweller machine which is affordable. The device must be portable that allows one to carry it anywhere with less efforts. The land dwelling machine so designed should be good in its appearance and marked to be attractive. The machine should weigh less than 5kg and it is to be small in size.The machine must be 30cm in length. It should be affordable which implies its cost to be limited and not greater than Rs.4000/-.
