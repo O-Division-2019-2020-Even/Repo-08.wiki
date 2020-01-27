@@ -48,7 +48,6 @@ To get the clarification regarding what our client actually wants from our LAND 
 |5.|The cost of the machine should be 3000-4000 rupees.|
 |6.|The machine  should complete its action of digging and covering within certain time.|
 |7.|The machine should contain a battery source.|
-
 |8.|The machine should have better clearance so as to reduce friction.|
 
 ## 1.4 Functions
