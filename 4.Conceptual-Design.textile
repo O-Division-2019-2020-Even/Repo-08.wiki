@@ -2,15 +2,15 @@
 
 |SL.No|Functions|
 |1.|The machine should be provide with physical operators like 'start' and 'stop' button.|
-|2.|The machine should be able to dig and bury.|
+|2.|The machine should be able to dig.|
 |3.|The movements of machine must be co-ordinated and balanced.|
-|4.|The machine may have function of sensing the obstacles.|
+|4.|The machine should be able to sense the obstacles.|
 |5.|The machine should stop digging once it is covers itself in sand.|
-|6.|The digging speed of machine should be fast.|
+|6.|The digging speed of machine should be controlled and uniform.|
 
 ## FUNCTION TREE
                      
-!![image](https://user-images.githubusercontent.com/59945449/73699374-a4009200-4709-11ea-8b5d-eb46ab2622e6.png)!
+
 ## MORPHOLGICAL CHART
 
 
