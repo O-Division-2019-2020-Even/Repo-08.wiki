@@ -8,7 +8,7 @@
 
 **1.Assign weightage for the stated objectives**
 |Objectives|Weightage|
-|----------|---------|
+|--|--|
 |1.Affordable|8|
 |2.Educative|9|
 |3.Durable|5|
