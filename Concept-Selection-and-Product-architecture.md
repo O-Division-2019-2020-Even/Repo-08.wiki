@@ -9,3 +9,9 @@
 **1.Assign weightage for the stated objectives**
 |Objectives|Weightage|
 |----------|---------|
+|Affordable|8|
+|Educative|9|
+|Durable|5|
+|Children friendly|6|
+|Portability|4|
+
