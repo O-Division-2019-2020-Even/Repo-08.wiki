@@ -1,6 +1,6 @@
 ##   **ESTABLISHING FUNCTIONS** 
+
 |SL.No|Functions|
-|-----|---------|
 |1.|The machine should be provide with physical operators like 'start' and 'stop' button.|
 |2.|The machine should be able to dig and bury.|
 |3.|The movements of machine must be co-ordinated and balanced.|
